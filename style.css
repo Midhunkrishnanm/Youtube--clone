@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  
+}
+
+ body {
+  font-family: Roboto, sans-serif;
+  background-color: white;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  height: 56px; 
+  background-color: white;
+  position: sticky;
+  top: 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.youtube-logo {
+  width: 90px;
+  cursor: pointer;
+}
+.header-search {
+  display: flex;
+  align-items: center;
+  flex: 0 1 728px;
+}
+.header-search form {
+  display: flex;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 40px 0 0 40px; 
+  overflow: hidden;
+  margin-left: 40px;
+}
+
+.header-search input {
+  flex: 1; 
+  height: 40px;
+  padding: 0 15px;
+  border: none;
+  outline: none; 
+}
+
+.header-search button {
+  width: 65px;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-left: none;
+  background-color: #f8f8f8;
+  cursor: pointer;
+}
+
+/*main body*/
+.mainbody {
+height : calc(100vh-70px);
+display: flex;
+overflow: hidden;
+}
+/*sidebar*/
+.sidebar{
+height : 100%;
+width:230px;
+background -color: white;
+overflow-y: scroll;
+}
+
+.sidebar_categories{
+width: 100%;
+display: flex;
+flex-direction: column;
+margin-bottom: 15px;
+margin-top: 15px;
+
+}
+
+.sidebar_category{
+display: flex;
+align-items: center;
+padding : 12px 25px;
+}
+
+.sidebar_category span{
+margin-left: 15px;
+}
+
+.sidebar_category:hover{
+background: #e5e5e5;
+cursor: pointer;
+}
+
+.sidebar:webkit-scrollbar {
+display:none;
+}
+
+hr{
+height: 1px;
+background-color:#e5e5e5;
+border: none;
+
+}
+
+/*videos*/
+
+.videos{
+Background-color: #f9f9f9;
+width: 100%;
+min-height : 100vh;
+padding: 15px 25px;
+border-top: 1px solid #ddd;
+overflow-y: scroll;
+}
+.video_container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 per row */
+    gap: 20px;
+}
+
+.video {
+width: 300px;
+
+}
+
+.video_thumbnail {
+width:100%;
+height:170px;
+overflow:hidden;
+border-radius: 10px;
+}
+.video_thumbnail img{
+object-fit: cover;
+height: 100%;
+width: 100%;
+display: block;
+}
+.Author img {
+object-fit: cover;
+border-radius: 50%;
+height: 40px;
+width: 40px;
+margin-right: 10px;
+}
+
+.video details{
+display: flex;
+margin-top: 10px;
+}
